@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-03T12:16:30+00:00",
+  "modules": {
+    "mod-negative-lmp-solar-harvester": {
+      "id": "mod-negative-lmp-solar-harvester",
+      "name": "Midday Negative-LMP Solar Harvester",
+      "author": "Elena Vance",
+      "handle": "@evance-grid",
+      "category": "Grid Arbitrage",
+      "license": "MIT",
+      "claimed_savings_pct": 76.4,
+      "simulated_savings_pct": 100.0,
+      "landauer_multiple": 1788854374.66452,
+      "net_energy_joules": -1.6144356729690164e-07,
+      "recycled_joules": 5.727089814924484e-07,
+      "harvested_joules": 4.769848545043794e-07,
+      "xp": 575,
+      "bounty_credits_usd": 14.5,
+      "evaluation_count": 5,
+      "last_evaluated_at": "2026-12-03T12:16:30+00:00"
+    },
+    "mod-dirty-rect-vision-gate": {
+      "id": "mod-dirty-rect-vision-gate",
+      "name": "Dirty-Rect Spatial Vision Gate",
+      "author": "Kenji Takahashi",
+      "handle": "@ktakahashi-vis",
+      "category": "Render-Frame Sparsity",
+      "license": "MIT",
+      "claimed_savings_pct": 79.1,
+      "simulated_savings_pct": 100.0,
+      "landauer_multiple": 1355080159.786037,
+      "net_energy_joules": -8.916356345149799e-10,
+      "recycled_joules": 4.744642337448907e-07,
+      "harvested_joules": 2.39918212612526e-07,
+      "xp": 575,
+      "bounty_credits_usd": 14.5,
+      "evaluation_count": 5,
+      "last_evaluated_at": "2026-12-03T12:16:30+00:00"
+    },
+    "mod-markov-blanket-iot-filter": {
+      "id": "mod-markov-blanket-iot-filter",
+      "name": "Markov-Blanket Sensor Blanket",
+      "author": "Amara Okafor",
+      "handle": "@amara-fep",
+      "category": "Active Inference",
+      "license": "Apache-2.0",
+      "claimed_savings_pct": 71.8,
+      "simulated_savings_pct": 98.36,
+      "landauer_multiple": 2197547139.084332,
+      "net_energy_joules": 5.0275730233476234e-08,
+      "recycled_joules": 6.38358151893837e-07,
+      "harvested_joules": 3.373560763498981e-07,
+      "xp": 568,
+      "bounty_credits_usd": 14.09,
+      "evaluation_count": 5,
+      "last_evaluated_at": "2026-12-03T12:16:30+00:00"
+    },
+    "mod-symplectic-kv-recycler": {
+      "id": "mod-symplectic-kv-recycler",
+      "name": "Symplectic Long-Context KV Recycler",
+      "author": "Jonas Giduquio",
+      "handle": "@jabe-arch",
+      "category": "Symplectic Memory",
+      "license": "MIT",
+      "claimed_savings_pct": 74.5,
+      "simulated_savings_pct": 100.0,
+      "landauer_multiple": 1503089499.3009288,
+      "net_energy_joules": -3.676348016135082e-08,
+      "recycled_joules": 5.211413374081941e-07,
+      "harvested_joules": 3.0189786008336407e-07,
+      "xp": 575,
+      "bounty_credits_usd": 14.5,
+      "evaluation_count": 5,
+      "last_evaluated_at": "2026-12-03T12:16:30+00:00"
+    }
+  },
+  "contributors": {
+    "@evance-grid": {
+      "handle": "@evance-grid",
+      "author": "Elena Vance",
+      "xp": 575,
+      "bounty_credits_usd": 14.5,
+      "modules_count": 1,
+      "best_savings_pct": 100.0,
+      "tier": "Symplectic Steward"
+    },
+    "@ktakahashi-vis": {
+      "handle": "@ktakahashi-vis",
+      "author": "Kenji Takahashi",
+      "xp": 575,
+      "bounty_credits_usd": 14.5,
+      "modules_count": 1,
+      "best_savings_pct": 100.0,
+      "tier": "Symplectic Steward"
+    },
+    "@amara-fep": {
+      "handle": "@amara-fep",
+      "author": "Amara Okafor",
+      "xp": 568,
+      "bounty_credits_usd": 14.09,
+      "modules_count": 1,
+      "best_savings_pct": 98.36,
+      "tier": "Symplectic Steward"
+    },
+    "@jabe-arch": {
+      "handle": "@jabe-arch",
+      "author": "Jonas Giduquio",
+      "xp": 575,
+      "bounty_credits_usd": 14.5,
+      "modules_count": 1,
+      "best_savings_pct": 100.0,
+      "tier": "Symplectic Steward"
+    }
+  },
+  "last_source": "src\\data\\communityModules.json"
+}

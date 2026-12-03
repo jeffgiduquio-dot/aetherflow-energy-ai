@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-03T12:16:30+00:00",
+  "entries": {
+    "http://arxiv.org/abs/2611.09870v1": {
+      "id": "http://arxiv.org/abs/2611.09870v1",
+      "title": "AI Exposure and the Changing Responsibilities in Job Postings",
+      "authors": [
+        "Dora Zhao",
+        "Lin Ai",
+        "Pranav Khadpe",
+        "Siddharth Suri",
+        "Scott Counts"
+      ],
+      "published": "2026-11-06",
+      "url": "http://arxiv.org/abs/2611.09870v1",
+      "summary": "The growing adoption of artificial intelligence (AI) in the workplace has raised questions about how employer demand for different work activities is changing. We examine how the prevalence and content of work activities in online job postings change in association with activity-level measures of AI exposure, derived from Copilot and Claude usage. To enable systematic comparisons, we develop a pipeline that extracts ",
+      "relevance_score": 35.0,
+      "novelty_score": 94.0,
+      "priority_score": 61.55,
+      "query": "thermodynamic computing energy efficient AI",
+      "source": "arxiv_live"
+    },
+    "http://arxiv.org/abs/2603.28944v2": {
+      "id": "http://arxiv.org/abs/2603.28944v2",
+      "title": "Faith in AI can narrow the futures individuals consider",
+      "authors": [
+        "Aoi Naito",
+        "Hirokazu Shirado"
+      ],
+      "published": "2026-03-30",
+      "url": "http://arxiv.org/abs/2603.28944v2",
+      "summary": "Artificial intelligence (AI) predictions are increasingly used to inform human decisions. Here, using a behavioral implementation of the classic Newcomb's paradox in 1,305 participants, we show that AI predictions can also shape the reasoning people use to make a decision. In this paradigm, perceived predictive authority can alter how people reason about their future actions, leading them to forgo a guaranteed reward",
+      "relevance_score": 35.0,
+      "novelty_score": 87.0,
+      "priority_score": 58.4,
+      "query": "thermodynamic computing energy efficient AI",
+      "source": "arxiv_live"
+    },
+    "http://arxiv.org/abs/2501.02842v1": {
+      "id": "http://arxiv.org/abs/2501.02842v1",
+      "title": "Foundations of GenIR",
+      "authors": [
+        "Qingyao Ai",
+        "Jingtao Zhan",
+        "Yiqun Liu"
+      ],
+      "published": "2025-01-06",
+      "url": "http://arxiv.org/abs/2501.02842v1",
+      "summary": "The chapter discusses the foundational impact of modern generative AI models on information access (IA) systems. In contrast to traditional AI, the large-scale training and superior data modeling of generative AI models enable them to produce high-quality, human-like responses, which brings brand new opportunities for the development of IA paradigms. In this chapter, we identify and introduce two of them in details, ",
+      "relevance_score": 35.0,
+      "novelty_score": 83.5,
+      "priority_score": 56.83,
+      "query": "thermodynamic computing energy efficient AI",
+      "source": "arxiv_live"
+    },
+    "http://arxiv.org/abs/1211.0310v1": {
+      "id": "http://arxiv.org/abs/1211.0310v1",
+      "title": "Large Synoptic Survey Telescope: Dark Energy Science Collaboration",
+      "authors": [
+        "LSST Dark Energy Science Collaboration"
+      ],
+      "published": "2012-11-01",
+      "url": "http://arxiv.org/abs/1211.0310v1",
+      "summary": "This white paper describes the LSST Dark Energy Science Collaboration (DESC), whose goal is the study of dark energy and related topics in fundamental physics with data from the Large Synoptic Survey Telescope (LSST). It provides an overview of dark energy science and describes the current and anticipated state of the field. It makes the case for the DESC by laying out a robust analytical framework for dark energy sc",
+      "relevance_score": 50.0,
+      "novelty_score": 52.0,
+      "priority_score": 50.9,
+      "query": "thermodynamic computing energy efficient AI",
+      "source": "arxiv_live"
+    },
+    "http://arxiv.org/abs/astro-ph/0510346v1": {
+      "id": "http://arxiv.org/abs/astro-ph/0510346v1",
+      "title": "The Dark Energy Survey",
+      "authors": [
+        "The Dark Energy Survey Collaboration"
+      ],
+      "published": "2005-10-12",
+      "url": "http://arxiv.org/abs/astro-ph/0510346v1",
+      "summary": "We describe the Dark Energy Survey (DES), a proposed optical-near infrared survey of 5000 sq. deg of the South Galactic Cap to ~24th magnitude in SDSS griz, that would use a new 3 sq. deg CCD camera to be mounted on the Blanco 4-m telescope at Cerro Telolo Inter-American Observatory (CTIO). The survey data will allow us to measure the dark energy and dark matter densities and the dark energy equation of state through",
+      "relevance_score": 50.0,
+      "novelty_score": 52.0,
+      "priority_score": 50.9,
+      "query": "thermodynamic computing energy efficient AI",
+      "source": "arxiv_live"
+    },
+    "http://arxiv.org/abs/2608.27938v2": {
+      "id": "http://arxiv.org/abs/2608.27938v2",
+      "title": "The thermodynamic freedom of a thermodynamic computer",
+      "authors": [
+        "Stephen Whitelam"
+      ],
+      "published": "2026-08-28",
+      "url": "http://arxiv.org/abs/2608.27938v2",
+      "summary": "Thermodynamic computers are stochastic physical devices designed to perform calculations at the thermal energy scale. Their operation is constrained by the equations of stochastic thermodynamics, among which are a set of bounds, known as speed limits, that relate a thermodynamic computer's run time to its computational progress and the heat it dissipates. Using the Wasserstein speed limit we assess the thermodynamic ",
+      "relevance_score": 78.0,
+      "novelty_score": 87.0,
+      "priority_score": 82.05,
+      "query": "thermodynamic computing energy efficient AI",
+      "source": "arxiv_live"
+    },
+    "http://arxiv.org/abs/2601.04358v1": {
+      "id": "http://arxiv.org/abs/2601.04358v1",
+      "title": "Energy-Time-Accuracy Tradeoffs in Thermodynamic Computing",
+      "authors": [
+        "Alberto Rolandi",
+        "Paolo Abiuso",
+        "Patryk Lipka-Bartosik",
+        "Maxwell Aifer",
+        "Patrick J. Coles",
+        "Mart\u00ed Perarnau-Llobet"
+      ],
+      "published": "2026-01-07",
+      "url": "http://arxiv.org/abs/2601.04358v1",
+      "summary": "In the paradigm of thermodynamic computing, instead of behaving deterministically, hardware undergoes a stochastic process in order to sample from a distribution of interest. While it has been hypothesized that thermodynamic computers may achieve better energy efficiency and performance, a theoretical characterization of the resource cost of thermodynamic computations is still lacking. Here, we analyze the fundamenta",
+      "relevance_score": 76.0,
+      "novelty_score": 87.0,
+      "priority_score": 80.95,
+      "query": "thermodynamic computing energy efficient AI",
+      "source": "arxiv_live"
+    },
+    "http://arxiv.org/abs/2411.11540v1": {
+      "id": "http://arxiv.org/abs/2411.11540v1",
+      "title": "The Jevons Paradox In Cloud Computing: A Thermodynamics Perspective",
+      "authors": [
+        "Prateek Sharma"
+      ],
+      "published": "2024-11-18",
+      "url": "http://arxiv.org/abs/2411.11540v1",
+      "summary": "How do we explain the simultaneous growth in energy efficiency of cloud computing and its energy consumption? The Jevons paradox provides one perspective of this phenomenon. However, it is not clear or obvious \\emph{why} the Jevons paradox exists, and \\emph{when} is it applicable. To answer these questions, we seek inspiration from thermodynamics, and model the cloud as a thermodynamic system. We find that system gro",
+      "relevance_score": 76.0,
+      "novelty_score": 80.0,
+      "priority_score": 77.8,
+      "query": "thermodynamic computing energy efficient AI",
+      "source": "arxiv_live"
+    },
+    "http://arxiv.org/abs/2305.00855v1": {
+      "id": "http://arxiv.org/abs/2305.00855v1",
+      "title": "Jointly Managing Electrical and Thermal Energy in Solar- and Battery-powered Computer Systems",
+      "authors": [
+        "Noman Bashir",
+        "Yasra Chandio",
+        "David Irwin",
+        "Fatima M. Anwar",
+        "Jeremy Gummeson",
+        "Prashant Shenoy"
+      ],
+      "published": "2023-05-01",
+      "url": "http://arxiv.org/abs/2305.00855v1",
+      "summary": "Environmentally-powered computer systems operate on renewable energy harvested from their environment, such as solar or wind, and stored in batteries. While harvesting environmental energy has long been necessary for small-scale embedded systems without access to external power sources, it is also increasingly important in designing sustainable larger-scale systems for edge applications. For sustained operations, suc",
+      "relevance_score": 50.0,
+      "novelty_score": 76.5,
+      "priority_score": 61.93,
+      "query": "thermodynamic computing energy efficient AI",
+      "source": "arxiv_live"
+    },
+    "http://arxiv.org/abs/1911.01968v2": {
+      "id": "http://arxiv.org/abs/1911.01968v2",
+      "title": "Thermodynamic Computing",
+      "authors": [
+        "Tom Conte",
+        "Erik DeBenedictis",
+        "Natesh Ganesh",
+        "Todd Hylton",
+        "John Paul Strachan",
+        "R. Stanley Williams",
+        "Alexander Alemi",
+        "Lee Altenberg",
+        "Gavin Crooks",
+        "James Crutchfield",
+        "Lidia del Rio",
+        "Josh Deutsch",
+        "Michael DeWeese",
+        "Khari Douglas",
+        "Massimiliano Esposito",
+        "Michael Frank",
+        "Robert Fry",
+        "Peter Harsha",
+        "Mark Hill",
+        "Christopher Kello",
+        "Jeff Krichmar",
+        "Suhas Kumar",
+        "Shih-Chii Liu",
+        "Seth Lloyd",
+        "Matteo Marsili",
+        "Ilya Nemenman",
+        "Alex Nugent",
+        "Norman Packard",
+        "Dana Randall",
+        "Peter Sadowski",
+        "Narayana Santhanam",
+        "Robert Shaw",
+        "Adam Stieg",
+        "Elan Stopnitzky",
+        "Christof Teuscher",
+        "Chris Watkins",
+        "David Wolpert",
+        "Joshua Yang",
+        "Yan Yufik"
+      ],
+      "published": "2019-11-05",
+      "url": "http://arxiv.org/abs/1911.01968v2",
+      "summary": "The hardware and software foundations laid in the first half of the 20th Century enabled the computing technologies that have transformed the world, but these foundations are now under siege. The current computing paradigm, which is the foundation of much of the current standards of living that we now enjoy, faces fundamental limitations that are evident from several perspectives. In terms of hardware, devices have b",
+      "relevance_score": 61.0,
+      "novelty_score": 62.5,
+      "priority_score": 61.68,
+      "query": "thermodynamic computing energy efficient AI",
+      "source": "arxiv_live"
+    }
+  },
+  "last_query": "thermodynamic computing energy efficient AI",
+  "last_source": "arxiv_live"
+}

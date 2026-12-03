@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "package": "aetherflow-energy-ai",
+  "version": "1.0.0",
+  "license": "MIT",
+  "released_at": "2026-12-03T12:16:45+00:00",
+  "verification_timestamp": "2026-12-03T12:16:45+00:00",
+  "deliverable_count": 19,
+  "sha256_hashes": {
+    "package.json": "a47243428495f118bd76d3df7c214b61483ecd3564400f271f98f5dd6e5996c2",
+    "LICENSE": "b0ab4362acd762ea40ab4615d8ae9c95dc2da47805e1b320887cd65e9fde71cf",
+    "README.md": "fc97d5b0cebe75e4276f77658c224d4cb554acd37b86a44b238c1a0f4887ff60",
+    "OPEN_PROTOCOL.md": "93348e6812e4ad186e4bf89229853f9c3641483edac10b1093e2029340a56c46",
+    "CONTRIBUTING.md": "12a8b16c2308d478e2fad65f95b16bbeb8b5a1a65ea6030183dd1097c25097b1",
+    "ITERATION_LOG.md": "5235448cef3a1b85ef8648b742e1d90f42e53376e80c8bcd27b467a647b7af83",
+    "netlify.toml": "8cd531f9059132c56185bc30536b324ecdb1f3699809189b42d97866cc207b83",
+    "vercel.json": "6f4ee26ef13f674cfb6c81bc871e454e837c94d3d3e9e14734744f14f448682e",
+    ".github/workflows/deploy.yml": "89ae7e874c442ae29b8c53ac381e7bb52a589b44084e1c5d467a93e26d76345f",
+    "public/llms.txt": "7ea27a8c01722ba21bcb3b9d345d85b94639ab9ec47f062c990cac3bdbc7326e",
+    "src/data/communityModules.json": "733202e7f161633e60c635094b4cfbf238ab9a18fa546415eae5a4b07588aa7a",
+    "sdk_python/aether_gate/__init__.py": "8fffcc80e11c241cf6057a12f97e96cf6db961f1c2511858ca1b256cfd37ca05",
+    "sdk_python/aether_gate/core.py": "3bd0e5b32149207f8cb419f4f15e4b59981d959ca82cfea4e46c53125708de99",
+    "sdk_python/aether_gate/benchmark.py": "b347c49f4ce53acfafad75c96d0375e82f244cb991e15e5e0c29aef45f1867f4",
+    "edge-api/worker.ts": "926b0e00ae79c8154e825a9e62ba9e63c31a1294a48d4bf489a5dd3adf3ef897",
+    "edge-api/wrangler.toml": "96a03b564e72dc1fb466bd68c23e8f006e3008ff3d32b12be0797d92c87d9cee",
+    "aether_manager_agent/agent.py": "527ad804ed534b2c34f235558d9ccca894cc85f9069a92a39a0bc5beee6e20bf",
+    "aether_manager_agent/tools.py": "394e0833fb1fc33e2bc5c91f7f1033895e7cf49e637162bac24dc238a01249bf",
+    "aether_manager_agent/cli.py": "3f39374eee649351265eb5dc9db51c3837211a39a5be3b3fe61e48d98469a76a"
+  }
+}

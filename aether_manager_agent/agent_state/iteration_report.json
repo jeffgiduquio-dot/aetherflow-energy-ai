@@ -1,0 +1,75 @@
+{
+  "status": "ok",
+  "generated_at": "2026-12-03T12:16:30+00:00",
+  "pareto_validated": true,
+  "pareto_checks": {
+    "balanced_savings_ge_65_pct": true,
+    "balanced_beats_v1_energy": true,
+    "balanced_beats_v1_stability": true,
+    "knob_reduction_12_to_1": true,
+    "symplectic_drift_lt_1e_3": true
+  },
+  "recommended_mode": "harvest",
+  "symplectic_drift_500_steps": 7.337285486612762e-05,
+  "mode_sweep": {
+    "harvest": {
+      "mode": "harvest",
+      "knob_count": 1,
+      "savings_vs_baseline_pct": 95.7163,
+      "v2_improvement_over_v1_pct": 91.1098,
+      "net_energy_joules": 4.3865263652631245e-07,
+      "v1_net_energy_joules": 4.934122402018501e-06,
+      "baseline_net_energy_joules": 1.0239999999999997e-05,
+      "stability_score": 70.5347,
+      "v1_stability_score": 46.2609,
+      "landauer_multiple": 2170460559.6772804
+    },
+    "balanced": {
+      "mode": "balanced",
+      "knob_count": 1,
+      "savings_vs_baseline_pct": 88.8682,
+      "v2_improvement_over_v1_pct": 76.8976,
+      "net_energy_joules": 1.139901384080503e-06,
+      "v1_net_energy_joules": 4.934122402018501e-06,
+      "baseline_net_energy_joules": 1.0239999999999997e-05,
+      "stability_score": 65.7898,
+      "v1_stability_score": 46.2609,
+      "landauer_multiple": 2880306229.607454
+    },
+    "surge": {
+      "mode": "surge",
+      "knob_count": 1,
+      "savings_vs_baseline_pct": 56.9837,
+      "v2_improvement_over_v1_pct": 10.7265,
+      "net_energy_joules": 4.404865749638439e-06,
+      "v1_net_energy_joules": 4.934122402018501e-06,
+      "baseline_net_energy_joules": 1.0239999999999997e-05,
+      "stability_score": 42.7706,
+      "v1_stability_score": 46.2609,
+      "landauer_multiple": 7808740544.408748
+    }
+  },
+  "setpoint_probes": [
+    {
+      "mode": "harvest",
+      "adapted_surprise_threshold": 0.3436,
+      "adapted_recycle_gain": 0.58,
+      "adapted_harvest_gain": 0.4287,
+      "probe_savings_pct": 99.8976
+    },
+    {
+      "mode": "balanced",
+      "adapted_surprise_threshold": 0.2092,
+      "adapted_recycle_gain": 0.5,
+      "adapted_harvest_gain": 0.2932,
+      "probe_savings_pct": 94.0133
+    },
+    {
+      "mode": "surge",
+      "adapted_surprise_threshold": 0.08,
+      "adapted_recycle_gain": 0.35,
+      "adapted_harvest_gain": 0.1355,
+      "probe_savings_pct": 66.6608
+    }
+  ]
+}

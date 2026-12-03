@@ -1,0 +1,9 @@
+name = "aetherflow-edge-api"
+main = "worker.ts"
+compatibility_date = "2026-01-15"
+workers_dev = true
+
+[vars]
+AETHERFLOW_VERSION = "1.0.0"
+PRICING_USD_PER_1K_CALLS = "0.0005"
+LANDAUER_JOULES_AT_300K = "2.8705e-21"

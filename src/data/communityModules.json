@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mod-negative-lmp-solar-harvester",
+    "name": "Midday Negative-LMP Solar Harvester",
+    "author": "Elena Vance",
+    "handle": "@evance-grid",
+    "category": "Grid Arbitrage",
+    "targetDomain": "Batch Embeddings & KV-Cache Consolidation",
+    "surpriseThreshold": 0.18,
+    "recycleRatio": 0.82,
+    "harvestWeight": 0.88,
+    "estimatedSavingsPct": 76.4,
+    "description": "Defers non-urgent vector indexing and episodic memory distillation until grid Locational Marginal Prices drop below $0/MWh during 11:00-14:00 solar curtailment.",
+    "license": "MIT"
+  },
+  {
+    "id": "mod-dirty-rect-vision-gate",
+    "name": "Dirty-Rect Spatial Vision Gate",
+    "author": "Kenji Takahashi",
+    "handle": "@ktakahashi-vis",
+    "category": "Render-Frame Sparsity",
+    "targetDomain": "Edge Video & Robotics Telemetry",
+    "surpriseThreshold": 0.24,
+    "recycleRatio": 0.89,
+    "harvestWeight": 0.42,
+    "estimatedSavingsPct": 79.1,
+    "description": "Mirrors browser compositor dirty-rectangle repainting: freezes unchanged background patches in symplectic J-memory and runs full attention only on high-KL motion regions.",
+    "license": "MIT"
+  },
+  {
+    "id": "mod-markov-blanket-iot-filter",
+    "name": "Markov-Blanket Sensor Blanket",
+    "author": "Amara Okafor",
+    "handle": "@amara-fep",
+    "category": "Active Inference",
+    "targetDomain": "Industrial IoT & Smart Building Controls",
+    "surpriseThreshold": 0.15,
+    "recycleRatio": 0.78,
+    "harvestWeight": 0.65,
+    "estimatedSavingsPct": 71.8,
+    "description": "Applies CSS-containment-inspired Markov blankets around HVAC and solar microgrid nodes so steady-state telemetry propagates locally without cloud round-trips.",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "mod-symplectic-kv-recycler",
+    "name": "Symplectic Long-Context KV Recycler",
+    "author": "Jonas Giduquio",
+    "handle": "@jabe-arch",
+    "category": "Symplectic Memory",
+    "targetDomain": "Long-Context Code & Architecture Agents",
+    "surpriseThreshold": 0.21,
+    "recycleRatio": 0.86,
+    "harvestWeight": 0.54,
+    "estimatedSavingsPct": 74.5,
+    "description": "Rotates low-entropy prefix keys in on-chip SRAM via skew-symmetric phase updates and triggers DRAM weight reloads only when token surprise crosses the PI-Lyapunov bound.",
+    "license": "MIT"
+  }
+]
